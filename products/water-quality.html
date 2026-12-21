@@ -11,59 +11,34 @@
 <meta name="theme-color" content="#06121d">
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap">
-<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/app.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="wrap">
-  <a class="brand" href="../index.html" aria-label="ADMA SDB Platform home"><img src="../assets/brand/adma_neg.png" alt="Abu Dhabi Maritime Academy"><span class="sep"></span><img class="orb" src="../assets/brand/orb_neg.png" alt="Orbion Maritime"></a>
-  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav class="nav" id="nav" aria-label="Main">
-    <a href="../index.html#products">Products</a>
-    <a href="../index.html#system">How it connects</a>
-    <a href="../index.html#results">Results</a>
-    <a href="../publications.html">Publications</a>
-    <a href="../index.html#about">About</a>
-  </nav>
-</div></header>
-<main id="main">
-<section class="hero p-hero" style="padding:0"><div class="hero-bg" style="background-image:url(../assets/img/water-quality.jpg);opacity:.22;background-size:auto 100%;background-position:right center;background-repeat:no-repeat"></div><div class="wrap">
-  <div class="crumb"><a href="../index.html">Platform</a> / <a href="../index.html#products">Products</a> / Water quality</div>
-  <h1>Water quality at the ports and the desalination intakes</h1>
-  <p class="lead">Every morning the newest clear Sentinel-2 image is read at 14 ports and intakes: how murky the water is and whether algal pigment is showing, with a history for each site.</p>
-  <div class="meta"><span class="chip">Water quality</span><span class="chip live">Every morning</span></div>
-</div></section>
-<section><div class="wrap split">
-  <div class="prose"><span class="eyebrow">Why it matters</span><p>Desalination plants make most of the UAE&#x27;s drinking water and take it straight from the sea. Mud stirred up by dredging or storms and algae from a bloom both make that harder.</p><p>Port operators and environment teams also need to see a plume from dredging or a discharge early, and to show what the water looked like on a given day.</p></div>
-  <div class="box"><h3>Who uses it</h3><ul class="ticks"><li>Desalination plant operators</li><li>Port environment and dredging teams</li><li>The daily Marine Watch report</li></ul></div>
-</div></section>
-<section><div class="wrap">
-  <h2 class="h">How it works</h2>
-  <ol class="steps"><li><div><h3>Take the newest clear image</h3><p>For each site the platform finds the newest Sentinel-2 pass with a clear view of the water around it.</p></div></li><li><div><h3>Remove glint and haze</h3><p>A short-wave infrared band is used to remove the sun&#x27;s reflection and haze over the sea.</p></div></li><li><div><h3>Measure murkiness and pigment</h3><p>Turbidity is estimated from the red and near-infrared light (published method of Dogliotti and others, 2015), and a red-edge index shows algal pigment.</p></div></li><li><div><h3>Leave out what cannot be read</h3><p>Water shallower than 5 m is masked with the platform&#x27;s own depth map, so a bright seabed is not read as murky water. Cloud and the shore rim are masked too.</p></div></li><li><div><h3>Keep the history</h3><p>Each site keeps its figures day by day, so a change stands out against that site&#x27;s own normal.</p></div></li></ol>
-</div></section>
-<section><div class="wrap">
-  <h2 class="h">Results</h2>
-  <div class="figs"><div class="fig"><b>14</b><span>sites</span><small>7 AD Ports assets, Khor Fakkan and 6 desalination intakes</small></div><div class="fig"><b>20 m</b><span>pixels</span><small>Sentinel-2, every clear pass</small></div><div class="fig"><b>daily</b><span>update</span><small>after the morning Bloom Watch run</small></div></div>
-</div></section><section><div class="wrap"><h2 class="h">On the platform</h2><div class="gallery"><figure><img loading="lazy" src="../assets/img/water-quality.jpg" alt="Turbidity over the natural-colour image at Khalifa Port and Fujairah Port."><figcaption>Turbidity over the natural-colour image at Khalifa Port and Fujairah Port.</figcaption></figure></div></div></section><section><div class="wrap split">
-  <div class="box"><h3>What comes out</h3><ul class="ticks"><li>Natural-colour picture of each site</li><li>Turbidity map (FNU, indicative) and share of water above a set level</li><li>Algal pigment index map</li><li>History per site and a layer on the Marine Watch map</li></ul></div>
-  <div class="box limits"><h3>Honest limits</h3><ul class="ticks warn"><li>Values are indicative until checked against water samples at each site.</li><li>Close to quays and the shore the figure is less reliable.</li><li>Cloud hides some days; the site then keeps its last clear reading, with its date.</li></ul></div>
-</div></section>
-<section><div class="wrap">
-  <h2 class="h" style="font-size:22px">Data sources</h2>
-  <div class="sources"><span>Copernicus Sentinel-2 (ESA)</span><span>Platform depth map (for the shallow-water mask)</span></div>
-  <div class="pn" style="margin-top:44px"><a href="bathymetry.html"><small>Previous</small>Seabed depth</a><a class="next" href="bloom-watch.html"><small>Next</small>Bloom Watch</a></div>
-</div></section>
-</main>
-<footer><div class="wrap">
-  <div class="cols">
-    <div>
-      <div class="logos"><img src="../assets/brand/adma_neg.png" alt="Abu Dhabi Maritime Academy"><img src="../assets/brand/orb_neg.png" alt="Orbion Maritime"></div>
-      <p>The ADMA SDB Platform is developed and run in house at Abu Dhabi Maritime Academy (AD Ports Group) with Orbion Maritime.</p>
-    </div>
-    <div><h4>Products</h4><ul><li><a href="../products/bathymetry.html">Seabed depth</a></li><li><a href="../products/water-quality.html">Water quality</a></li><li><a href="../products/bloom-watch.html">Bloom Watch</a></li><li><a href="../products/oil-watch.html">Oil Watch</a></li><li><a href="../products/vessel-watch.html">Vessel Watch</a></li><li><a href="../products/incidents.html">Incident follow-up and Incident Watch</a></li><li><a href="../products/weather-model.html">ADMA Weather Model</a></li><li><a href="../products/coast-change.html">Coast change</a></li><li><a href="../products/mangrove-watch.html">Mangrove Watch</a></li><li><a href="../products/ghg-watch.html">GHG Watch</a></li><li><a href="../products/marine-watch-report.html">Marine Watch report and live map</a></li><li><a href="../products/energy-sites.html">Energy sites</a></li></ul></div>
-    <div><h4>Data</h4><p>Contains modified Copernicus Sentinel data (ESA), Landsat data (NASA / USGS), ICESat-2 data (NASA) and other open data named on each page. A satellite map is a guide, not a survey: every figure on this site is checked against independent measurements and its limits are stated.</p></div>
+<header class="bar">
+  <div class="bar-top">
+    <a class="brand" href="../index.html" aria-label="ADMA SDB Platform home"><img src="../assets/brand/adma_neg.png" alt="Abu Dhabi Maritime Academy"><span class="sep"></span><img class="orb" src="../assets/brand/orb_neg.png" alt="Orbion Maritime"></a>
+    <span class="bar-title">ADMA SDB Platform</span>
+    <nav class="bar-links" aria-label="Site"><a href="../index.html#connect">How it connects</a><a href="../publications.html">Publications</a></nav>
   </div>
-  <div class="fine"><span>© 2026 Abu Dhabi Maritime Academy</span><span>Figures as of December 2026</span></div>
+  <nav class="rail" aria-label="Products"><a class="rail-home" href="../index.html">Overview</a><a class="" href="../products/bathymetry.html">Seabed depth</a><a class="on" href="../products/water-quality.html" aria-current=page>Water quality</a><a class="" href="../products/bloom-watch.html">Bloom Watch</a><a class="" href="../products/oil-watch.html">Oil Watch</a><a class="" href="../products/vessel-watch.html">Vessel Watch</a><a class="" href="../products/incidents.html">Incidents</a><a class="" href="../products/weather-model.html">Weather model</a><a class="" href="../products/coast-change.html">Coast change</a><a class="" href="../products/mangrove-watch.html">Mangrove Watch</a><a class="" href="../products/ghg-watch.html">GHG Watch</a><a class="" href="../products/marine-watch-report.html">Daily report</a><a class="" href="../products/energy-sites.html">Energy sites</a></nav>
+</header>
+<main id="main">
+<div class="wrap page">
+  <div class="phead">
+    <div><h1>Water quality <span class="chip live">Every morning</span></h1><p class="lead">Every morning the newest clear Sentinel-2 image is read at 14 ports and intakes: how murky the water is and whether algal pigment is showing, with a history for each site.</p></div>
+    <div class="pn"><a href="bathymetry.html" aria-label="Previous: Seabed depth">← Seabed depth</a><a href="bloom-watch.html" aria-label="Next: Bloom Watch">Bloom Watch →</a></div>
+  </div>
+  <div class="split">
+    <div class="left"><figure class="still"><img src="../assets/img/water-quality.jpg" alt="Turbidity over the natural-colour image at Khalifa Port and Fujairah Port."></figure><p class="cap">Turbidity over the natural-colour image at Khalifa Port and Fujairah Port.</p></div>
+    <div class="right"><div class="tabs" data-tabs="water-quality"><div class="tabbar" role="tablist"><button type="button" role="tab" id="t-overview" aria-controls="p-overview" aria-selected="true" data-tab="overview">Overview</button><button type="button" role="tab" id="t-how" aria-controls="p-how" aria-selected="false" data-tab="how">How it works</button><button type="button" role="tab" id="t-results" aria-controls="p-results" aria-selected="false" data-tab="results">Results</button><button type="button" role="tab" id="t-outputs" aria-controls="p-outputs" aria-selected="false" data-tab="outputs">Outputs and limits</button><button type="button" role="tab" id="t-pictures" aria-controls="p-pictures" aria-selected="false" data-tab="pictures">Pictures</button></div><div class="panels"><section class="panel" role="tabpanel" id="p-overview" aria-labelledby="t-overview" data-panel="overview"><h2 class="panel-h">Overview</h2><div class="two"><div class="prose"><p>Desalination plants make most of the UAE&#x27;s drinking water and take it straight from the sea. Mud stirred up by dredging or storms and algae from a bloom both make that harder.</p><p>Port operators and environment teams also need to see a plume from dredging or a discharge early, and to show what the water looked like on a given day.</p></div><div><h3>Who uses it</h3><ul class="ticks"><li>Desalination plant operators</li><li>Port environment and dredging teams</li><li>The daily Marine Watch report</li></ul></div></div></section><section class="panel" role="tabpanel" id="p-how" aria-labelledby="t-how" data-panel="how" hidden><h2 class="panel-h">How it works</h2><ol class="steps"><li><b>Take the newest clear image</b><span>For each site the platform finds the newest Sentinel-2 pass with a clear view of the water around it.</span></li><li><b>Remove glint and haze</b><span>A short-wave infrared band is used to remove the sun&#x27;s reflection and haze over the sea.</span></li><li><b>Measure murkiness and pigment</b><span>Turbidity is estimated from the red and near-infrared light (published method of Dogliotti and others, 2015), and a red-edge index shows algal pigment.</span></li><li><b>Leave out what cannot be read</b><span>Water shallower than 5 m is masked with the platform&#x27;s own depth map, so a bright seabed is not read as murky water. Cloud and the shore rim are masked too.</span></li><li><b>Keep the history</b><span>Each site keeps its figures day by day, so a change stands out against that site&#x27;s own normal.</span></li></ol></section><section class="panel" role="tabpanel" id="p-results" aria-labelledby="t-results" data-panel="results" hidden><h2 class="panel-h">Results</h2><div class="figs small n3"><div class="fig"><b>14</b><span>sites</span><small>7 AD Ports assets, Khor Fakkan and 6 desalination intakes</small></div><div class="fig"><b>20 m</b><span>pixels</span><small>Sentinel-2, every clear pass</small></div><div class="fig"><b>daily</b><span>update</span><small>after the morning Bloom Watch run</small></div></div></section><section class="panel" role="tabpanel" id="p-outputs" aria-labelledby="t-outputs" data-panel="outputs" hidden><h2 class="panel-h">Outputs and limits</h2><div class="two"><div><h3>What comes out</h3><ul class="ticks"><li>Natural-colour picture of each site</li><li>Turbidity map (FNU, indicative) and share of water above a set level</li><li>Algal pigment index map</li><li>History per site and a layer on the Marine Watch map</li></ul></div><div class="limits"><h3>Honest limits</h3><ul class="ticks warn"><li>Values are indicative until checked against water samples at each site.</li><li>Close to quays and the shore the figure is less reliable.</li><li>Cloud hides some days; the site then keeps its last clear reading, with its date.</li></ul></div></div><h3 class="mt">Data sources</h3><div class="sources"><span>Copernicus Sentinel-2 (ESA)</span><span>Platform depth map (for the shallow-water mask)</span></div></section><section class="panel" role="tabpanel" id="p-pictures" aria-labelledby="t-pictures" data-panel="pictures" hidden><h2 class="panel-h">Pictures</h2><div class="gallery"><figure><img loading="lazy" src="../assets/img/water-quality.jpg" alt="Turbidity over the natural-colour image at Khalifa Port and Fujairah Port."><figcaption>Turbidity over the natural-colour image at Khalifa Port and Fujairah Port.</figcaption></figure></div></section></div></div></div>
+  </div>
+</div>
+</main>
+<footer class="foot"><div class="wrap">
+  <span>© 2026 Abu Dhabi Maritime Academy · with Orbion Maritime</span>
+  <span>Contains modified Copernicus Sentinel data (ESA), Landsat (NASA/USGS) and ICESat-2 (NASA) data. A satellite map is a guide, not a survey.</span>
 </div></footer>
-<script src="../assets/js/site.js"></script>
+<script src="../assets/js/app.js"></script>
 </body></html>
